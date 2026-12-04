@@ -1,0 +1,26 @@
+{
+  "name": "yubi-bond-pricing-engine",
+  "version": "1.0.0",
+  "description": "Deterministic, high-throughput fixed-income bond pricing, risk analytics, and demand-elasticity engine for the Yubi Engineering Campus Challenge.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "run": "node src/cli.ts",
+    "test": "node --test tests/*.test.ts",
+    "benchmark": "node src/cli.ts --benchmark",
+    "ui": "node src/server.ts"
+  },
+  "keywords": [
+    "fixed-income",
+    "bond-pricing",
+    "quant",
+    "yield-curve",
+    "elasticity",
+    "yubi"
+  ],
+  "license": "MIT"
+}
